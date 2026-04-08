@@ -1,0 +1,12 @@
+{
+    "notes": [
+      {
+        "id": 1,
+        "content": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      },
+      {
+        "id": 2,
+        "content": "Вторая заметка для примера"
+      }
+    ]
+  }
